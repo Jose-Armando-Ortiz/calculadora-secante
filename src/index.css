@@ -1,0 +1,22 @@
+/* Minimal CSS: Tailwind removed to avoid PostCSS errors.
+   If you want Tailwind at runtime, include the CDN script in index.html:
+   <script src="https://cdn.tailwindcss.com"></script>
+*/
+
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  margin: 0;
+  background: #f8fafc; /* gray-50 */
+  color: #111827; /* gray-900 */
+  min-height: 100vh;
+}
+
+.input-focus:focus { outline: 2px solid rgba(99,102,241,0.25); }
+.btn-primary { background:#4f46e5; color:white; padding:0.6rem 1rem; border-radius:0.5rem; }
+.btn-secondary { background:white; color:#4f46e5; padding:0.6rem 1rem; border-radius:0.5rem; border:1px solid #e6e9f9; }
+
+.font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, 'Roboto Mono', 'Courier New', monospace; }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 1rem; }
+
